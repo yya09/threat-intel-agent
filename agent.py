@@ -4,8 +4,7 @@ import requests
 from google import genai
 
 CISA_KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
-MODEL_ID = "gemini-2.5-flash"
-
+MODEL_ID = "gemini-3.5-flash-lite"
 def fetch_recent_kevs(max_items: int = 5) -> list[dict]:
     resp = requests.get(CISA_KEV_URL, timeout=30)
     resp.raise_for_status()
